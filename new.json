@@ -3,6 +3,19 @@
   "ios_app_store_link": "",
   "sticker_packs": [
     {
+      "identifier":"christmasas1",
+      "name":"Christmas 2",
+      "animated_sticker_pack":true,
+      "sound_sticker_pack":true,         
+      "stickers":"6"
+    },
+    {
+      "identifier": "christmas1",
+      "name": "Christmas 1",
+      "animated_sticker_pack": false,
+      "stickers": "10"
+    },
+    {
       "identifier": "dragonballz134",
       "name": "Dragon Ball Z 134",
       "animated_sticker_pack": true,
@@ -925,12 +938,6 @@
       "name": "Dragon Ball Z 98",
       "animated_sticker_pack": false,
       "stickers": "15"
-    },
-    {
-      "identifier": "christmas1",
-      "name": "Christmas 1",
-      "animated_sticker_pack": false,
-      "stickers": "10"
     },
     {
       "identifier": "dragonballz95",
