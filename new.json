@@ -24,6 +24,13 @@
       "stickers":"6"
     },      
     {
+      "identifier":"dragonballas4",
+      "name":"Dragon Ball Z Sound 4",
+      "animated_sticker_pack":true,
+      "sound_sticker_pack":true,         
+      "stickers":"6"
+    },     
+    {
       "identifier":"christmasas1",
       "name":"Christmas 2",
       "animated_sticker_pack":true,
