@@ -17,6 +17,13 @@
       "stickers":"6"
     },     
     {
+      "identifier":"dragonballas3",
+      "name":"Dragon Ball Z Sound 3",
+      "animated_sticker_pack":true,
+      "sound_sticker_pack":true,         
+      "stickers":"6"
+    },      
+    {
       "identifier": "dragonballz134",
       "name": "Dragon Ball Z 134",
       "animated_sticker_pack": true,
